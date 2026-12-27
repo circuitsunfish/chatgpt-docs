@@ -1,0 +1,26 @@
+{
+  "org": "humanservices-vermont",
+  "excluded_id_ranges": [[98927, 99038]],
+  "excluded_label": "FSDNet NVDA-audit Tasks",
+  "excluded_detail_file": "FSDNET_AUDIT.md",
+  "excluded_summary_note": "Recommend Q1CY27 for all of these -- the audit's own target finishes within Q1.",
+  "extra_accessibility_keywords": [],
+  "misclassified_accessibility_ids": [89086, 89157],
+  "accessibility_default_tag": "Q1",
+  "accessibility_default_reason": "accessibility remediation -- can't start in earnest until the relevant audit pass completes",
+  "individual_recommendations": {
+    "96303": {"tag": "Q1", "reason": "stuck in PR review 14+ business days, safer to tag Q1"},
+    "96704": {"tag": "Q4", "reason": "small, already started, realistic to close this quarter"}
+  },
+  "obsolete_rules": [
+    {
+      "area_path": "AHS DCF - Client Server",
+      "reason": "likely superseded by completed repo migration"
+    },
+    {
+      "item_type": "Test Case",
+      "area_label": "FSDNet",
+      "reason": "abandoned Test Plan #93038 -- recommend retiring, not scheduling"
+    }
+  ]
+}

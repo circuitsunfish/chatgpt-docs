@@ -1,0 +1,11 @@
+{
+  "valid_codes_file": "time-reporting-codes.txt",
+  "leave_codes": ["SICK", "ANNL", "HOL", "PERS"],
+  "default_code": "41038DCF",
+  "always_excluded_event_names": ["Lunch", "8 am"],
+  "standard_workday_hours": 8.0,
+  "standard_lunch_hours": 1.0,
+  "billing_increment_minutes": 15,
+  "code_token_pattern": "\\b(\\d{5}[A-Z0-9]*|TRAIN(?:ING)?|NONBILL|TSKSUP)\\b",
+  "code_aliases": {"TRAINING": "TRAIN"}
+}

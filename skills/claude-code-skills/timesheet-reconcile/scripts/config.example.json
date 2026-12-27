@@ -1,0 +1,26 @@
+{
+  "_comment": "Copy this to timesheet_config.json in your own project folder and fill in your employer's real values. Nothing in this example file is read by the script unless you point --config at it directly.",
+
+  "valid_codes_file": "time-reporting-codes.txt",
+  "_valid_codes_file_comment": "Path (relative to where you run the script, or absolute) to a tab/space-separated text file: first column is the code, rest of the line is a human-readable description. First line is treated as a header and skipped. Used to normalize loosely-typed calendar tags against real codes.",
+
+  "leave_codes": ["SICK", "VACATION", "PERSONAL", "HOLIDAY"],
+  "_leave_codes_comment": "Any Task Profile ID / tag containing one of these tokens (case-insensitive substring match) is treated as leave, not work, and given absolute priority over anything else overlapping it.",
+
+  "default_code": "GENERIC",
+  "_default_code_comment": "Fallback code for events with no specific, recognized billing code in their tag (e.g. a bare 'meeting' or blank tag) -- only used for time nothing more specific claims.",
+
+  "always_excluded_event_names": ["Lunch", "Out of office"],
+  "_always_excluded_event_names_comment": "Calendar event names that should never be counted as work or leave at all, regardless of tag -- e.g. a lunch block, or a personal non-working self-block.",
+
+  "standard_workday_hours": 8.0,
+  "standard_lunch_hours": 1.0,
+  "billing_increment_minutes": 15,
+  "_increment_comment": "Most timesheet systems only accept time in fixed increments (e.g. 15 min = quarter-hour). Per-code daily totals are rounded to this before being reported; itemized detail stays exact for audit purposes.",
+
+  "code_token_pattern": null,
+  "_code_token_pattern_comment": "Optional regex (as a JSON string) overriding how a billing code is extracted from a raw tag string, if your codes don't look like simple alphanumeric tokens. Leave null to use the built-in generic pattern.",
+
+  "code_aliases": {"TRAINING": "TRAIN"},
+  "_code_aliases_comment": "Optional map of {raw token found in a tag: real code to use instead} for cases where people type a readable word but the real code is shorter/different."
+}
