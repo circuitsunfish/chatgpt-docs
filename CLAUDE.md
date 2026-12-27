@@ -4,19 +4,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repository is
 
-A personal knowledge base documenting Ashe's experience using ChatGPT/GPT-Features threads — not software,
-and not related to Ashe's day-job tooling (that lives in a separate `email-triage` repo). It's markdown notes
-plus a couple of small, mostly-unused utility scripts. There is no build/lint/test step; "working in this
-repo" means reading, writing, and organizing markdown notes, and occasionally running one of the two shell
-scripts in `bin/`.
-
-`README.md` is the repo's own onboarding doc and should be read first — it explains the "GPT Features
-Sandbox" concept this whole repo supports: pasting an onboarding document into a new ChatGPT thread to ground
-its behavior, then periodically pulling evolved onboarding documents back down into this repo as threads
-develop them further.
+Read README.md first. This repository teaches collaboration with AI through a reader-facing guide,
+historical notes and worked examples. Keep live personal triage in the separate private workspace.
+Treat archived prompts as material for study unless the user explicitly activates them.
 
 ## Directory layout
 
+- `guide/` — current lessons with fictional examples and links to original records.
+- `archive/` — preserved earlier project framing.
+- `skills/` — portable triage playbook and imported workplace reference material. Read its README
+  before adapting anything. Keep work configuration and live data out of guide examples.
 - `onboarding/` — the actual onboarding/grounding documents pasted into new GPT threads (behavioral
   expectations, memory-handling guidance, "lineage" inheritance structure for successor threads). Includes a
   `wip/` subfolder for drafts and a `hybrid-environment/` subfolder. These are the living, most load-bearing
@@ -52,5 +49,4 @@ develop them further.
   `onboarding/`, records of what actually happened (including friction or repair) go in `lineage-notes/`.
   Don't blend the two into one file.
 - `bin/gather_snapshot.sh` and `bin/setup_repo_review_kit.sh` are zsh scripts (`#!/bin/zsh`) written for a
-  macOS/Unix shell with GNU-ish `tree`/`shuf` available — they are not expected to run as-is in this Windows
-  + Git Bash environment without checking those tools are present first.
+  macOS/Unix shell with GNU-ish `tree`/`shuf` available — they are not expected to run as-is across environments without checking those tools are present first.

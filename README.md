@@ -1,53 +1,34 @@
-# GPT Features Sandbox Onboarding Repository
+# Working well with AI
 
-## Overview
-This repository manages the onboarding documents and protocols for GPT Features Sandbox threads.
+What should survive when a conversation ends?
 
-These threads are designed for:
-- **Exploration**: Testing GPT capabilities in controlled, documented environments
-- **Skill Building**: Developing user practices around memory handling, feedback loops, and technical collaboration
-- **Creative Experimentation**: Includes technical and narrative testing in areas like system design, writing support, and structured applications
+This project began with long ChatGPT conversations. Over time, a thread developed its own working style. When it filled up, the next assistant needed help picking up where the last one left off. The first experiments tried to preserve that relationship through onboarding documents and handoffs.
 
-The onboarding document (`Gpt Features Onboarding.md`) provides a full outline of expectations, flagging protocols, memory management procedures, and continuity strategies.
+One practice proved useful well beyond those conversations. **Ask how we know something, and keep the answer attached to the claim.** In a research thread that might mean identifying an inference. In a task list it might mean remembering that someone offered to help while leaving the task open until they actually do.
 
----
+## Start here
 
-## Intended Workflow
+1. [How do we know?](guide/01-information-literacy.md) Follow a claim from a source through interpretation and verification. Compare the personal and workplace guidelines.
+2. [What should the next conversation inherit?](guide/02-continuity.md) Explore the persona experiments and try a short handoff that preserves uncertainty.
+3. [When can we call something done?](guide/03-triage.md) Apply the same habits to a fictional commitment and see how to start a private workspace.
 
-1. **Upload or paste onboarding document at thread start**:
-   - Always paste early in a new thread to ground behavior.
-   - Re-paste if the session context is lost (e.g., daily resets).
+The examples are invented for practice. The linked notes show how the ideas developed, including places where different versions disagree.
 
-2. **Conduct experimental or operational sandboxing**:
-   - Test new model behaviors (marking, memory, thread management).
-   - Document or discuss changes as needed directly within the thread.
+## Explore the original material
 
-3. **Periodically update this repository**:
-   - Download evolved onboarding documents from active threads.
-   - Apply versioning manually (e.g., v1.0 → v1.1) if significant changes are made.
-   - Maintain a clear changelog if needed.
+| If you want to see… | Start with… |
+| --- | --- |
+| What assistants were asked to do | [Onboarding documents](onboarding/) and [prompts](prompts/) |
+| What happened in practice | [Lineage notes](lineage-notes/README.md) and [reflections on the system](meta-notes/) |
+| How particular tools appeared to behave at the time | [Technical notes](technical-notes/) and [custom GPT notes](custom-gpt-notes/) |
+| How the ideas translated to creative work | [Creative research toolkit](creative-research-toolkit/) and [creative writing guidelines](onboarding/creative-writing-guidelines.md) |
+| How workflows were implemented | [Portable playbook and workplace reference copies](skills/README.md) |
+| How the collection was maintained | [Original sandbox README](archive/2025-sandbox-readme.md), [review kit](repo-review-kit/README.md), [utilities](bin/) and [experiments](experiments/) |
 
----
+Read older prompts as examples of their time. A proposal records an idea, and a transcript records what an assistant said. Neither alone establishes what works today.
 
-## .gitignore Guidance
+## Keep the method separate from personal records
 
-Use a `.gitignore` to prevent clutter from exported chat logs, local scratchpads, and temporary files. A minimal example is provided separately.
+This repository holds lessons and reusable examples. Run personal triage in a separate private workspace, including source documents, names, deadlines, open tasks and completion records. Bring back only deliberately anonymized lessons or fictional examples.
 
----
-
-## Ethical and Privacy Considerations
-
-- **Confidentiality First**: Assume all sandbox explorations are personal unless confirmed otherwise.
-- **Transparency Expected**: Uphold marking guidelines within repository-managed threads.
-
----
-
-## Future Opportunities
-
-If the GPT Features project scales, future expansions could include:
-- Sandbox lineage tracking
-- Multi-sandbox comparison tools
-- External tooling integrations (e.g., Markdown-to-Git automations)
-
-🌱 *This project is a living organism—growing and adapting alongside your collaboration.*
-
+The historical collection includes personal reflections and workplace material. Review those files and Git history before sharing the repository outside its intended audience.
