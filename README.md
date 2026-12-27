@@ -1,34 +1,29 @@
-# Working well with AI
+# Information Literacy Kit
 
-What should survive when a conversation ends?
+## Working well with AI
 
-This project began with long ChatGPT conversations. Over time, a thread developed its own working style. When it filled up, the next assistant needed help picking up where the last one left off. The first experiments tried to preserve that relationship through onboarding documents and handoffs.
+A colleague writes “I could check on Friday.” Your assistant summarizes the thread as “They’ll check Friday.” Would you take the task off your list?
 
-One practice proved useful well beyond those conversations. **Ask how we know something, and keep the answer attached to the claim.** In a research thread that might mean identifying an inference. In a task list it might mean remembering that someone offered to help while leaving the task open until they actually do.
+This collection explores how to catch small changes in meaning, keep practicing the skills you value and leave enough evidence for the next person to pick up the work.
 
-## Start here
+This kit gives both people and AI assistants a way to notice that change, ask for evidence and repair the record. You can use it yourself.
 
-1. [How do we know?](guide/01-information-literacy.md) Follow a claim from a source through interpretation and verification. Compare the personal and workplace guidelines.
-2. [What should the next conversation inherit?](guide/02-continuity.md) Explore the persona experiments and try a short handoff that preserves uncertainty.
-3. [When can we call something done?](guide/03-triage.md) Apply the same habits to a fictional commitment and see how to start a private workspace.
-
-The examples are invented for practice. The linked notes show how the ideas developed, including places where different versions disagree.
-
-## Explore the original material
-
-| If you want to see… | Start with… |
+| Menu | Where to go |
 | --- | --- |
-| What assistants were asked to do | [Onboarding documents](onboarding/) and [prompts](prompts/) |
-| What happened in practice | [Lineage notes](lineage-notes/README.md) and [reflections on the system](meta-notes/) |
-| How particular tools appeared to behave at the time | [Technical notes](technical-notes/) and [custom GPT notes](custom-gpt-notes/) |
-| How the ideas translated to creative work | [Creative research toolkit](creative-research-toolkit/) and [creative writing guidelines](onboarding/creative-writing-guidelines.md) |
-| How workflows were implemented | [Portable playbook and workplace reference copies](skills/README.md) |
-| How the collection was maintained | [Original sandbox README](archive/2025-sandbox-readme.md), [review kit](repo-review-kit/README.md), [utilities](bin/) and [experiments](experiments/) |
+| Get the kit | [Information Literacy Guidelines Kit](information-literacy/information-literacy-guidelines-kit.md) |
+| Find where a conversation went off course | [Recognizing drift](information-literacy/recognizing-drift.md) |
+| Lore on how this project changed over time | [Origins and evolution](origins-and-evolution.md) |
 
-Read older prompts as examples of their time. A proposal records an idea, and a transcript records what an assistant said. Neither alone establishes what works today.
+## Examples of better information literacy improving my interactions in other areas 
 
-## Keep the method separate from personal records
+- [Workplace feedback](information-literacy/examples/workplace-feedback.md) — Are we measuring the same work?
 
-This repository holds lessons and reusable examples. Run personal triage in a separate private workspace, including source documents, names, deadlines, open tasks and completion records. Bring back only deliberately anonymized lessons or fictional examples.
 
-The historical collection includes personal reflections and workplace material. Review those files and Git history before sharing the repository outside its intended audience.
+## Where the ideas came from
+
+The [early sandbox](archive/2025-sandbox-readme.md) explored how a long conversation could pass its working habits to a successor. Compare the [instructions](onboarding/) with [accounts of what happened](lineage-notes/README.md). The [technical notes](technical-notes/) record observations about tools at the time. Later [workplace examples](skills/README.md) show how similar questions arose in everyday planning.
+
+The author and other users report improvements in conversations and in evaluating information elsewhere. These experiences motivated the exercises. How much the skills transfer across settings remains an open question.
+
+Keep real tasks and private source material in a separate workspace. Share fictional or deliberately anonymized examples. Review historical files and Git history for sensitive material before wider distribution.
+
